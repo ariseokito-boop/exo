@@ -1,0 +1,8 @@
+mapped_payload.exe
+decrypted_payload.exe
+*.obj
+*.lib
+*.exp
+map_host.cpp
+map_host.exe
+xor_crypt.exe
